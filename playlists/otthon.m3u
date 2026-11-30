@@ -364,3 +364,5 @@ https://cloudfront44.lexanetwork.com:1344/relay01/HDE051.sdp/playlist.m3u8
 https://cloudfront44.lexanetwork.com:1344/freerelay/zegtv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="ZugloTV.hu@SD" tvg-name="Zuglo TV (360p)" group-title="Helyi TV" tvg-logo="https://i.imgur.com/wPqCtwR.png",Zuglo TV (360p)
 https://cloudfront44.lexanetwork.com:1344/freerelay/zuglotv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="HirTV.hu@SD" tvg-name="Hir TV" group-title="Unassigned" tvg-logo="https://i.imgur.com/xmIUDRN.png",Hir TV
+https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
