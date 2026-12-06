@@ -25,9 +25,9 @@ http://88.212.7.14/live/viasat6/index.m3u8
 #EXTINF:-1 tvg-id="Viasat.2.hu" tvg-name="Viasat2" group-title="Általános" tvg-logo="https://i.imgur.com/lEAhKPa.png",Viasat2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/viasat2/index.m3u8
-#EXTINF:-1 tvg-id="Galaxy4.hu" tvg-name="Galaxy4" group-title="Általános" tvg-logo="https://i.imgur.com/fTG99xh.png",Galaxy4
+#EXTINF:-1 tvg-id="Galaxy4.hu" tvg-name="Galaxy4" group-title="Általános" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/db/Galaxy4_2026.svg/revision/latest?cb=20260903131001",Galaxy4
 https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="TV4.hu" tvg-name="TV4" group-title="Általános" tvg-logo="https://i.imgur.com/cjypCfu.png",TV4
+#EXTINF:-1 tvg-id="TV4.hu" tvg-name="TV4" group-title="Általános" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/71/TV4_2026.svg/revision/latest?cb=20260903131018",TV4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="FEM3.hu@SD" tvg-name="FEM3" group-title="Általános" tvg-logo="https://i.imgur.com/AF4Sz8Z.png",FEM3
@@ -52,9 +52,9 @@ http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-id="m4.hu" tvg-name="M4 Sport (1080p)" group-title="Sport" tvg-logo="https://i.imgur.com/TQ4uJZk.png",M4 Sport (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
-#EXTINF:-1 tvg-id="Aréna4.hu" tvg-name="Arena4" group-title="Sport" tvg-logo="https://i.imgur.com/uAaQDr6.png",Arena4
+#EXTINF:-1 tvg-id="Aréna4.hu" tvg-name="Arena4" group-title="Sport" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/Arena4_2026.svg/revision/latest?cb=20260903130954",Arena4
 http://88.212.7.14/live/arena4/index.m3u8
-#EXTINF:-1 tvg-id="Match.4.hu" tvg-name="Match4 (1080p)" group-title="Sport" tvg-logo="https://i.imgur.com/hzexBLX.png",Match4 (1080p)
+#EXTINF:-1 tvg-id="Match.4.hu" tvg-name="Match4 (1080p)" group-title="Sport" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/55/Match4_2026.svg/revision/latest?cb=20260903131006",Match4 (1080p)
 http://141.94.193.53/Match4_HD/index.m3u8
 #EXTINF:-1 tvg-id="Sport1.hu" tvg-name="Sport 1" group-title="Sport" tvg-logo="https://i.imgur.com/X5X3tKC.png",Sport 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
@@ -104,10 +104,10 @@ http://88.212.7.14/live/mozi_plusz/index.m3u8
 #EXTINF:-1 tvg-id="Film+.hu" tvg-name="Film+" group-title="Film" tvg-logo="https://i.imgur.com/OWqzJyy.png",Film+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/film_plus_hun_atk/index.m3u8
-#EXTINF:-1 tvg-id="Film4.hu" tvg-name="Film4" group-title="Film" tvg-logo="https://i.imgur.com/X5N8CHf.png",Film4
+#EXTINF:-1 tvg-id="Film4.hu" tvg-name="Film4" group-title="Film" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/19/Film4_2026.svg/revision/latest?cb=20260903130958",Film4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/film4_hun/index.m3u8
-#EXTINF:-1 tvg-id="Max4.hu" tvg-name="MAX4 (1080p)" group-title="Film" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Max4_logo.png/960px-Max4_logo.png",MAX4 (1080p)
+#EXTINF:-1 tvg-id="Max4.hu" tvg-name="MAX4 (1080p)" group-title="Film" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/bd/Max4_2026.svg/revision/latest?cb=20260903131009",MAX4 (1080p)
 http://141.94.193.53/MAX4_HD/index.m3u8
 #EXTINF:-1 tvg-id="Prime.hu" tvg-name="Prime" group-title="Film" tvg-logo="https://i.imgur.com/VvZEP4s.png",Prime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
