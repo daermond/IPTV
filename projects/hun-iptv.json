@@ -1052,6 +1052,13 @@
     "id:ZugloTV.hu@SD": {
       "group": "Helyi TV",
       "enabled": false
+    },
+    "id:HirTV.hu@SD": {
+      "group": "Hírek",
+      "epg": {
+        "source": "epgshare-hu",
+        "id": "HIR.TV.hu"
+      }
     }
   }
 }
