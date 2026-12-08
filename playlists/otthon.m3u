@@ -212,8 +212,6 @@ http://88.212.7.14/live/kolyokklub_atk/index.m3u8
 http://88.212.7.14/live/nicktoons_hungary/index.m3u8
 #EXTINF:-1 tvg-id="ATV.hu" tvg-name="ATV (160p)" group-title="Hírek" tvg-logo="https://i.imgur.com/85sIvrX.png",ATV (160p)
 https://streamservers.atv.hu/atvlive/atvstream_1_aac/playlist.m3u8
-#EXTINF:-1 tvg-id="HtMusicChannel.hu@SD" tvg-name="H!T Music Channel (480p)" group-title="Zene" tvg-logo="https://i.imgur.com/sqC2hqV.png",H!T Music Channel (480p)
-http://hitmusic.hu/hitmusic.m3u8
 #EXTINF:-1 tvg-id="OxygenMusic.hu@HD" tvg-name="Oxygen Music (1080p)" group-title="Zene" tvg-logo="https://oxygenmusic.hu/static/media/logo.png",Oxygen Music (1080p)
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 #EXTINF:-1 tvg-id="Sláger.TV.hu" tvg-name="Slager TV" group-title="Zene" tvg-logo="https://i.imgur.com/qDNRgSQ.png",Slager TV
