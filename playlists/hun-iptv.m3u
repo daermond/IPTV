@@ -49,7 +49,7 @@ http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8
 http://88.212.7.14/live/tv2_comedy/index.m3u8
 #EXTINF:-1 tvg-id="m5.hu" tvg-name="M5" group-title="Általános" tvg-logo="https://i.imgur.com/y21wFd0.png",M5
 http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8
-#EXTINF:-1 tvg-id="m4.hu" tvg-name="M4 Sport" group-title="Sport" tvg-logo="https://i.imgur.com/TQ4uJZk.png",M4 Sport
+#EXTINF:-1 tvg-id="m4.hu" tvg-name="M4 Sport" group-title="Sport" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d6/M4_Sport_2025.svg/revision/latest?cb=20250725212653",M4 Sport
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
 #EXTINF:-1 tvg-id="Aréna4.hu" tvg-name="Arena4" group-title="Sport" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/Arena4_2026.svg/revision/latest?cb=20260903130954",Arena4
