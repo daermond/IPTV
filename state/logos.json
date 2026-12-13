@@ -34,7 +34,6 @@
   "Film4.hu@SD": "https://static.wikia.nocookie.net/logopedia/images/1/19/Film4_2026.svg/revision/latest?cb=20260903130958",
   "FilmCafe.hu@Hungary": "https://i.imgur.com/jaKRnzU.png",
   "FilmCafe.hu@Romania": "https://i.imgur.com/jaKRnzU.png",
-  "FilmMania.hu@SD": "https://i.imgur.com/crhsomk.png",
   "FilmPlus.hu@SD": "https://i.imgur.com/OWqzJyy.png",
   "FIXTV.hu@SD": "https://i.imgur.com/PLhh0Ps.png",
   "FoodNetwork.hu@SD": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png",
@@ -141,7 +140,6 @@
   "Viasat2.hu@SD": "https://i.imgur.com/lEAhKPa.png",
   "Viasat3.hu@SD": "https://i.imgur.com/ehx7R3A.png",
   "Viasat6.hu@SD": "https://i.imgur.com/kypSbFX.png",
-  "ViasatExplore.hu@SD": "https://i.imgur.com/DyT5pKB.png",
   "ViasatHistory.hu@SD": "https://i.imgur.com/wRP9XA7.png",
   "ViasatNature.hu@SD": "https://i.imgur.com/ousRqqD.png",
   "VolgyhidTV.hu@SD": "https://i.imgur.com/9krKKgU.png",
@@ -153,5 +151,10 @@
   "Zenebutik.hu@SD": "https://i.imgur.com/xGUlF78.png",
   "ZugloTV.hu@SD": "https://i.imgur.com/wPqCtwR.png",
   "HirTV.hu@SD": "https://i.imgur.com/xmIUDRN.png",
-  "FilmMania.hu@Poland": "https://i.imgur.com/crhsomk.png"
+  "FilmMania.hu@Poland": "https://i.imgur.com/crhsomk.png",
+  "CoolTV.hu@SD": "https://i.imgur.com/rXJtthd.png",
+  "HBOCentralEurope.hu@HD": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png",
+  "HBO2CentralEurope.hu@HD": "https://i.imgur.com/JiWBsLQ.png",
+  "HBO3CentralEurope.hu@HD": "https://i.imgur.com/3QIHh2V.png",
+  "FilmMania.hu@Romania": "https://i.imgur.com/crhsomk.png"
 }

@@ -37,7 +37,6 @@
       "id:Film4.hu@SD": "Film4",
       "id:FilmCafe.hu@Hungary": "Film Cafe",
       "id:FilmCafe.hu@Romania": "Film Cafe Romania",
-      "id:FilmMania.hu@SD": "Film Mania",
       "id:FilmPlus.hu@SD": "Film+",
       "id:FIXTV.hu@SD": "Fix TV (720p) [Not 24/7]",
       "id:FoodNetwork.hu@SD": "Food Network",
@@ -144,7 +143,6 @@
       "id:Viasat2.hu@SD": "Viasat2",
       "id:Viasat3.hu@SD": "Viasat 3",
       "id:Viasat6.hu@SD": "Viasat 6",
-      "id:ViasatExplore.hu@SD": "Viasat Explore",
       "id:ViasatHistory.hu@SD": "Viasat History",
       "id:ViasatNature.hu@SD": "Viasat Nature",
       "id:VolgyhidTV.hu@SD": "Völgyhíd TV (540p)",
@@ -156,7 +154,12 @@
       "id:Zenebutik.hu@SD": "Zenebutik",
       "id:ZugloTV.hu@SD": "Zuglo TV (360p)",
       "id:HirTV.hu@SD": "Hir TV",
-      "id:FilmMania.hu@Poland": "Film Mania Poland"
+      "id:FilmMania.hu@Poland": "Film Mania Poland",
+      "id:CoolTV.hu@SD": "Cool TV (1080p) [Geo-blocked]",
+      "id:HBOCentralEurope.hu@HD": "HBO Central Europe HD (1080p) [Geo-blocked]",
+      "id:HBO2CentralEurope.hu@HD": "HBO 2 Central Europe HD (1080p) [Geo-blocked]",
+      "id:HBO3CentralEurope.hu@HD": "HBO 3 Central Europe HD (1080p) [Geo-blocked]",
+      "id:FilmMania.hu@Romania": "Film Mania Romania (480p)"
     }
   }
 }
