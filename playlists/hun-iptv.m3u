@@ -112,10 +112,6 @@ http://88.212.7.14/live/prime/index.m3u8
 http://88.212.7.14/live/viasat_film/index.m3u8
 #EXTINF:-1 tvg-id="AXNSpin.hu@SD" tvg-name="AXN Spin (576i)" group-title="Film" tvg-logo="https://i.imgur.com/uVFenKm.png",AXN Spin (576i)
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
-#EXTINF:-1 tvg-id="Cinemax.2.hu" tvg-name="Cinemax 2" group-title="Film" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Cinemax_2_%282016%29.png/960px-Cinemax_2_%282016%29.png",Cinemax 2
-http://193.33.39.108:9009/play/a024
-#EXTINF:-1 tvg-id="Cinemax.hu" tvg-name="Cinemax" group-title="Film" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",Cinemax
-http://193.33.39.108:9023/play/a01b
 #EXTINF:-1 tvg-id="Moziklub.hu" tvg-name="Moziklub" group-title="Film" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Moziklub.svg/1920px-Moziklub.svg.png",Moziklub
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/moziklub_atk/index.m3u8
