@@ -93,7 +93,7 @@ http://88.212.7.14/live/animal_hun/index.m3u8
 #EXTINF:-1 tvg-id="OzoneTv.hu" tvg-name="Ozone TV" group-title="Ismeretterjesztő" tvg-logo="https://i.imgur.com/eSNF9qt.png",Ozone TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/ozone/index.m3u8
-#EXTINF:-1 tvg-id="ID:.Investigation.Discovery.hu" tvg-name="Investigation Discovery" group-title="Ismeretterjesztő" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png",Investigation Discovery
+#EXTINF:-1 tvg-id="ID:.Investigation.Discovery.hu" tvg-name="Investigation Discovery" group-title="Ismeretterjesztő" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/01/ID_%28Print%29.svg/revision/latest?cb=20210101125600",Investigation Discovery
 http://88.212.7.14/live/id_hun/index.m3u8
 #EXTINF:-1 tvg-id="Mozi+.hu" tvg-name="Mozi+" group-title="Film" tvg-logo="https://i.imgur.com/LtCnPFJ.png",Mozi+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
