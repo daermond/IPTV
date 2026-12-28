@@ -354,8 +354,6 @@ https://cloudfront44.lexanetwork.com:1344/freerelay/zegtv.sdp/playlist.m3u8
 https://cloudfront44.lexanetwork.com:1344/freerelay/zuglotv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="CoolTV.hu@SD" tvg-name="Cool TV (1080p) [Geo-blocked]" group-title="Unassigned" tvg-logo="https://i.imgur.com/rXJtthd.png",Cool TV (1080p) [Geo-blocked]
 http://141.94.193.53/Cool_HD/index.m3u8
-#EXTINF:-1 tvg-id="DunaWorld.hu@HD" tvg-name="Duna World HD (1080p)" group-title="Unassigned" tvg-logo="https://i.imgur.com/uOBQJZS.png",Duna World HD (1080p)
-http://edge02.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
 #EXTINF:-1 tvg-id="FilmMania.hu@Romania" tvg-name="Film Mania Romania (480p)" group-title="Unassigned" tvg-logo="https://i.imgur.com/crhsomk.png",Film Mania Romania (480p)
 https://live.colatvromania.com/filmmania/manifest
 #EXTINF:-1 tvg-id="HBO2CentralEurope.hu@HD" tvg-name="HBO 2 Central Europe HD (1080p) [Geo-blocked]" group-title="Unassigned" tvg-logo="https://i.imgur.com/JiWBsLQ.png",HBO 2 Central Europe HD (1080p) [Geo-blocked]
