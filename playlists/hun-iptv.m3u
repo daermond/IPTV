@@ -54,8 +54,6 @@ http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
 #EXTINF:-1 tvg-id="Aréna4.hu" tvg-name="Arena4" group-title="Sport" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8f/Arena4_2026.svg/revision/latest?cb=20260903130954",Arena4
 http://88.212.7.14/live/arena4/index.m3u8
-#EXTINF:-1 tvg-id="Match.4.hu" tvg-name="Match4" group-title="Sport" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/55/Match4_2026.svg/revision/latest?cb=20260903131006",Match4
-http://141.94.193.53/Match4_HD/index.m3u8
 #EXTINF:-1 tvg-id="Sport1.hu" tvg-name="Sport 1" group-title="Sport" tvg-logo="https://i.imgur.com/X5X3tKC.png",Sport 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/sport1_hun/index.m3u8
@@ -205,8 +203,6 @@ http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8
 http://88.212.7.14/live/dikh/index.m3u8
 #EXTINF:-1 tvg-id="CoolTV.hu@SD" tvg-name="Cool TV (1080p) [Geo-blocked]" group-title="Unassigned" tvg-logo="https://i.imgur.com/rXJtthd.png",Cool TV (1080p) [Geo-blocked]
 http://141.94.193.53/Cool_HD/index.m3u8
-#EXTINF:-1 tvg-id="FilmMania.hu@Romania" tvg-name="Film Mania Romania (480p)" group-title="Unassigned" tvg-logo="https://i.imgur.com/crhsomk.png",Film Mania Romania (480p)
-https://live.colatvromania.com/filmmania/manifest
 #EXTINF:-1 tvg-id="HBO2CentralEurope.hu@HD" tvg-name="HBO 2 Central Europe HD (1080p) [Geo-blocked]" group-title="Unassigned" tvg-logo="https://i.imgur.com/JiWBsLQ.png",HBO 2 Central Europe HD (1080p) [Geo-blocked]
 http://141.94.193.53/HBO2_HD/index.m3u8
 #EXTINF:-1 tvg-id="HBO3CentralEurope.hu@HD" tvg-name="HBO 3 Central Europe HD (1080p) [Geo-blocked]" group-title="Unassigned" tvg-logo="https://i.imgur.com/3QIHh2V.png",HBO 3 Central Europe HD (1080p) [Geo-blocked]
